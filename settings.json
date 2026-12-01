@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "ZaristanMC.aternos.me",
+    "ip": "mouthbrooder.aternos.host",
     "port": 60140,
-    "version": "26.2"
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
